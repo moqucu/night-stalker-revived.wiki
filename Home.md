@@ -19,3 +19,5 @@ Welcome to the night-stalker-revived wiki!
   * For macOS, [this](https://www.libsdl.org/release/SDL2-2.0.22.dmg) would the binary.
 
   * For macOS, move unpacked library to the expected folder
+
+* Create start up file with the following resolution parameter: -z1 (for 640 * 480 resolution which is 5 * 4 the original)
