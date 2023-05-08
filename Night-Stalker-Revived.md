@@ -26,5 +26,9 @@ Here is what it means for this project:
 
 * Implement the game's animations by using [sprite sheets](https://en.wikipedia.org/wiki/Texture_atlas) and an [adjacency list](https://en.wikipedia.org/wiki/Adjacency_list)
 
-Methodology
+# Methodology
+
+1. Generate all required resource files (sprite sheets, sound files, images, text, etc.)
+
+2. Iteratively write game code
 
