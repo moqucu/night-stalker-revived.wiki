@@ -30,5 +30,5 @@ Here is what it means for this project:
 
 1. Generate all required resource files (sprite sheets, sound files, images, text, etc.)
 
-2. Iteratively write game code
+2. Iteratively write game code and subsequently derive software design
 
