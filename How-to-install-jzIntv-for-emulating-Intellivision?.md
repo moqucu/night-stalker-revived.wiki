@@ -1,4 +1,4 @@
-The best way to access Night Stalker resources like bitmaps or gameplay is to emulate Intellivision on your system. Another group has created an Intellivision emulator called jzIntv. Below instructions aim at helping you install jzIntv, the required SDL framework, the original Night Stalker rom, and how to put it all together.
+The best way to access Night Stalker resources like bitmaps or gameplay is to emulate Intellivision on your system. Another group has created an Intellivision emulator called **jzIntv**. Below instructions aim at helping you install jzIntv, the required SDL framework, the Night Stalker rom, and how to put it all together.
 
 * Download jzIntv binaries
 
@@ -8,9 +8,13 @@ The best way to access Night Stalker resources like bitmaps or gameplay is to em
 
 * Unpack binaries to a folder, e.g. /Users/donald_duck/jzIntv
 
-* Find and download Intellivision Executive BIOS and Graphics ROM
+* Find and install Intellivision Executive BIOS and Graphics ROM
 
-  * 
+  * Both files are required to run cartridge roms
+
+  * Search for them via your favorite search engine and download them to the jzIntv subfolder called "rom"
+
+  * At the time of this article, I was able to find them [here](https://archive.org/details/OpenEmuBIOSPack)
 
 * Download Simple DirectMedia Layer (SDL)
 
@@ -22,13 +26,13 @@ The best way to access Night Stalker resources like bitmaps or gameplay is to em
 
   * Search the internet for a rom image of Intellivision's Night Stalker and download it
 
-  * At the time of this documentation update, I was able to find it [here](https://www.myabandonware.com/game/night-stalker-eb2#download) or [here]()
+  * At the time of this documentation update, I was able to find it [here](https://www.myabandonware.com/game/night-stalker-eb2#download)
 
-  * Ensure that the (unpacked) rom file ends on file extension ".int"
+  * Create a folder called "cartridge" under the previously created root folder for jzIntv and move the downloaded Night Stalker rom to that folder
 
-  * Create a folder called "cartridge" under the previously created root folder for jzIntv and move the downloaded Night Stalker rom (ending on .int) to that folder
+* Test the emulator and load the Night Stalker cartridge via jzIntv
 
-* Create a batch/shell file that will capture the CLI commands required for locally emulating Night Stalker
+  * Execute the following terminal command (macOS example): `./bin/jzintv -z1 cardridge/Night\ Stalker\ \(1982\)\(Mattel\).bin`
 
-  *  
+  * Above execution call can also been put into a batch/shell file
 
